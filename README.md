@@ -40,16 +40,10 @@ Capture the review interface and an audit export preview as `screenshots/moderat
 GitHub Actions installs dependencies and runs unit tests on pushes and pull requests.
 
 
-## Public browser demo
+## Live public demo
 
-Use the **Deploy to Streamlit** badge at the top of this README to publish this app from the `main` branch with `app.py` as the entry point. Streamlit Community Cloud will provide the public URL after the deployment completes successfully.
+**[Launch AI Content Safety and Moderation Review System](https://trinitysege-ai-content-safety-moderation-review-syst-app-gslcfm.streamlit.app/)**
 
-**Deployment checklist**
+This application is published on Streamlit Community Cloud. The deployment uses the `main` branch, `app.py` entry point and dependencies listed in `requirements.txt`. The GitHub source code, sample data, documentation and automated tests remain available in this repository.
 
-- Repository: `trinitysege/ai-content-safety-moderation-review-system`
-- Branch: `main`
-- Main file: `app.py`
-- Dependencies: `requirements.txt`
-- After deployment, open the public URL in a private browser window and test the complete sample workflow before sharing it with employers.
-
-**Live demo:** Pending first successful Streamlit Community Cloud deployment.
+Before sharing this demo with employers, test the sample workflow in a private browser window and confirm that uploads, review actions and downloads work as expected.
