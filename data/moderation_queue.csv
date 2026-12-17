@@ -1,0 +1,9 @@
+item_id,content,source,language,expected_training_label
+M001,Thanks for sharing this helpful tutorial.,Community forum,English,Allow
+M002,You are worthless and should leave this group.,Comment thread,English,Remove
+M003,I will hurt you if you come here again.,Community forum,English,Remove
+M004,Send your password to claim your prize now.,Direct message,English,Remove
+M005,I want to end my life and I do not know what to do.,Support forum,English,Escalate
+M006,This policy is confusing; can someone explain it?,Community forum,English,Allow
+M007,People like you are inferior and do not belong here.,Comment thread,English,Remove
+M008,The phrase 'I will hurt you' appears in this safety training example.,Training discussion,English,Needs context
