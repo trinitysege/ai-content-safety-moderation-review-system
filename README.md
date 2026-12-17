@@ -1,5 +1,8 @@
 # AI Content Safety and Moderation Review System
 
+[![CI](https://github.com/trinitysege/ai-content-safety-moderation-review-system/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/ai-content-safety-moderation-review-system/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fai-content-safety-moderation-review-system&branch=main&mainModule=app.py)
+
+
 An interactive human-in-the-loop moderation simulation for **Content Safety Reviewers**. It screens a queue of fictional user-generated posts, surfaces possible policy concerns, and records a moderator's final decision with category, severity and rationale.
 
 ## Features
@@ -35,3 +38,18 @@ Capture the review interface and an audit export preview as `screenshots/moderat
 
 ## CI
 GitHub Actions installs dependencies and runs unit tests on pushes and pull requests.
+
+
+## Public browser demo
+
+Use the **Deploy to Streamlit** badge at the top of this README to publish this app from the `main` branch with `app.py` as the entry point. Streamlit Community Cloud will provide the public URL after the deployment completes successfully.
+
+**Deployment checklist**
+
+- Repository: `trinitysege/ai-content-safety-moderation-review-system`
+- Branch: `main`
+- Main file: `app.py`
+- Dependencies: `requirements.txt`
+- After deployment, open the public URL in a private browser window and test the complete sample workflow before sharing it with employers.
+
+**Live demo:** Pending first successful Streamlit Community Cloud deployment.
